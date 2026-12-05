@@ -1,9 +1,9 @@
 <script lang="ts">
-    import { selectedShipId, ships } from '$lib/stores/ships';
-    import { simTime } from '$lib/stores/simulation';
-    import { getStarById } from '$lib/stars';
-    import { shipMetrics, properTimeFactor } from '$lib/utils';
-    import type { ShipParams } from '$lib/types';
+    import { selectedShipId, ships } from '#lib/stores/ships.ts';
+    import { simTime } from '#lib/stores/simulation.ts';
+    import { getStarById } from '#lib/stars.ts';
+    import { shipMetrics, properTimeFactor } from '#lib/utils/index.ts';
+    import type { ShipParams } from '#lib/types/index.ts';
 
     // Use Svelte 5 runes ($derived.by) with explicit types
     let ship: ShipParams | null = $derived.by<ShipParams | null>(() =>

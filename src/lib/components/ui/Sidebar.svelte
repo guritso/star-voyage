@@ -1,10 +1,10 @@
 <script lang="ts">
-    import { starsList, getStarById } from '$lib/stars';
-    import { ships, selectedShipId, targetStarId } from '$lib/stores/ships';
-    import { simTime } from '$lib/stores/simulation';
-    import { zoomToStarId } from '$lib/stores/stars';
+    import { starsList, getStarById } from '#lib/stars.ts';
+    import { ships, selectedShipId, targetStarId } from '#lib/stores/ships.ts';
+    import { simTime } from '#lib/stores/simulation.ts';
+    import { zoomToStarId } from '#lib/stores/stars.ts';
     import { get } from 'svelte/store';
-    import type { ShipParams, Star } from '$lib/types';
+    import type { ShipParams, Star } from '#lib/types/index.ts';
 
     let name = $state('');
     let searchQuery = $state('');

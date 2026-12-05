@@ -1,7 +1,7 @@
 import { writable, derived, get } from 'svelte/store';
-import { fetchLocalStars } from '$lib/data/stars-data';
-import type { Star } from '$lib/types';
-import { deduplicateStars, sortStarsByDistance, findStarById } from '$lib/utils';
+import { fetchLocalStars } from '#lib/data/stars-data.ts';
+import type { Star } from '#lib/types/index.ts';
+import { deduplicateStars, sortStarsByDistance, findStarById } from '#lib/utils/index.ts';
 // Use local stars as default
 export const stars = writable<Star[]>([]);
 export const starsList = derived([stars], ([$data]) => {

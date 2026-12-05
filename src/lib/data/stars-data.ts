@@ -1,5 +1,5 @@
-import type { Star } from '$lib/types';
-import csv from '$lib/assets/stars.csv?raw';
+import type { Star } from '#lib/types/index.ts';
+import csv from '#lib/assets/stars.csv?raw';
 
 export type LocalCsvRow = {
     id: string;

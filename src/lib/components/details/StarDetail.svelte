@@ -1,7 +1,7 @@
 <script lang="ts">
-    import type { Star } from '$lib/types';
-    import { selectedStarId } from '$lib/stores/stars';
-    import { getStarById } from '$lib/stars';
+    import type { Star } from '#lib/types/index.ts';
+    import { selectedStarId } from '#lib/stores/stars.ts';
+    import { getStarById } from '#lib/stars.ts';
     // runes-based derived with explicit typing
     let star: Star | null = $derived.by<Star | null>(() =>
         $selectedStarId ? (getStarById($selectedStarId) ?? null) : null
