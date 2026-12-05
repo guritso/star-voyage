@@ -1,12 +1,12 @@
 <script lang="ts">
-    import { starsList } from '$lib/stars';
-    import { ships, selectedShipId, targetStarId } from '$lib/stores/ships';
-    import { simTime } from '$lib/stores/simulation';
-    import { selectedStarId, zoomToStarId } from '$lib/stores/stars';
-    import { tagShow } from '$lib/stores/ui';
+    import { starsList } from '#lib/stars.ts';
+    import { ships, selectedShipId, targetStarId } from '#lib/stores/ships.ts';
+    import { simTime } from '#lib/stores/simulation.ts';
+    import { selectedStarId, zoomToStarId } from '#lib/stores/stars.ts';
+    import { tagShow } from '#lib/stores/ui.ts';
     import { get } from 'svelte/store';
-    import type { ShipParams } from '$lib/types';
-    import { shipMetrics } from '$lib/utils';
+    import type { ShipParams } from '#lib/types/index.ts';
+    import { shipMetrics } from '#lib/utils/index.ts';
     import Controls from '../ui/Controls.svelte';
     import Sidebar from '../ui/Sidebar.svelte';
     import ShipDetail from '../details/ShipDetail.svelte';

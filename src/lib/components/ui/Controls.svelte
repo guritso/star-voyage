@@ -1,6 +1,6 @@
 <script lang="ts">
-    import { simTime, simSpeed } from '$lib/stores/simulation';
-    import { tagShow } from '$lib/stores/ui';
+    import { simTime, simSpeed } from '#lib/stores/simulation.ts';
+    import { tagShow } from '#lib/stores/ui.ts';
     import {
         RotateCcw,
         Play,
